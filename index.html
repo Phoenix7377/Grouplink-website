@@ -16,6 +16,7 @@
   <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
   <header class="site-header">
     <a class="brand" href="#top" aria-label="Grouplink home"><span class="brand-mark"><span></span><span></span><span></span></span><span>group<span class="brand-light">link</span></span></a>
+    <button class="info-toggle" id="infoToggle" aria-label="Grouplink info">ⓘ</button>
     <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
     <nav class="main-nav" id="mainNav">
       <a href="#features">Features</a><a href="#how-it-works">How it works</a><a href="#privacy">Privacy</a>
@@ -72,6 +73,13 @@
     <section class="status-section section-wrap" id="get-started"><div class="status-card"><div><div class="section-kicker">THE JOURNEY STARTS HERE</div><h2>Grouplink is<br><em>in development.</em></h2><p>We're building the foundations first: a reliable Android app, a connected web experience, and a secure shared backend. Follow along as it takes shape.</p><div class="status-actions"><a class="button button-primary" href="https://github.com/Phoenix7377/Grouplink-website" target="_blank" rel="noopener noreferrer">Website repository <span>↗</span></a><span class="release-note"><i></i> No public app download yet</span></div></div><div class="progress-panel"><div class="progress-top"><span>BUILDING THE FOUNDATION</span><b>IN PROGRESS</b></div><div class="progress-line"><span></span></div><div class="progress-item"><i class="done">✓</i><span><b>Project foundation</b><small>Android project started</small></span></div><div class="progress-item"><i class="active">02</i><span><b>Web experience</b><small>Public preview being built</small></span></div><div class="progress-item"><i>03</i><span><b>Shared backend</b><small>Architecture and security design</small></span></div><div class="progress-item"><i>04</i><span><b>Connected features</b><small>Accounts, sharing, and messaging</small></span></div></div></div></section>
   </main>
 
+  <dialog class="info-dialog" id="infoDialog" aria-labelledby="infoTitle">
+    <div class="info-dialog-head"><h2 id="infoTitle">Grouplink</h2><button class="info-close" id="infoClose" aria-label="Close">×</button></div>
+    <p id="webVersion">Version 0.1.1</p>
+    <p class="info-status" id="webUpdateStatus">Checking version…</p>
+    <div class="info-actions"><button class="info-action" id="webUpdateButton" disabled>Update</button><a class="info-action" id="webRollbackButton" hidden>Return to previous version</a><a class="info-action" id="appDownloadButton" hidden>Download app</a></div>
+    <p class="info-footnote">Grouplink preview</p>
+  </dialog>
   <footer class="site-footer"><a class="brand" href="#top"><span class="brand-mark"><span></span><span></span><span></span></span><span>group<span class="brand-light">link</span></span></a><span>Bring your people closer.</span><span>© <span id="year"></span> Grouplink · In development</span></footer>
 </body>
 </html>
