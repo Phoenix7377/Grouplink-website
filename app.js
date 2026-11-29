@@ -27,7 +27,7 @@ const webUpdateStatus = document.querySelector("#webUpdateStatus");
 const webUpdateButton = document.querySelector("#webUpdateButton");
 const webRollbackButton = document.querySelector("#webRollbackButton");
 const appDownloadButton = document.querySelector("#appDownloadButton");
-const CURRENT_WEB_VERSION = "0.1.1";
+const CURRENT_WEB_VERSION = "0.1.2";
 const WEBSITE_REPO = "Phoenix7377/Grouplink-website";
 const APP_RELEASES_API = "https://api.github.com/repos/Phoenix7377/Grouplink/releases?per_page=2";
 
