@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1110">
+  <meta name="description" content="Grouplink brings family location sharing, messaging, and navigation together in one connected experience.">
+  <title>Grouplink — Your family, connected</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Grouplink home"><span class="brand-mark"><span></span><span></span><span></span></span><span>group<span class="brand-light">link</span></span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
+    <nav class="main-nav" id="mainNav">
+      <a href="#features">Features</a><a href="#how-it-works">How it works</a><a href="#privacy">Privacy</a>
+      <a class="nav-cta" href="#get-started">Explore Grouplink <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero section-wrap">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="pulse"></span> ONE PLACE FOR YOUR PEOPLE</div>
+        <h1>Closer, even<br>when you're <em>apart.</em></h1>
+        <p class="hero-lede">The family hub that brings location sharing, conversations, and getting there together into one thoughtful experience.</p>
+        <div class="hero-actions"><a class="button button-primary" href="#features">Discover Grouplink <span>↘</span></a><a class="text-link" href="#how-it-works">See the vision <span>→</span></a></div>
+        <div class="hero-proof"><div class="avatar-stack"><i>A</i><i>M</i><i>J</i><i>+</i></div><span>Designed around the people<br>you care about most.</span></div>
+      </div>
+      <div class="hero-visual" aria-label="Illustrative Grouplink family dashboard preview">
+        <div class="visual-orbit orbit-a"></div><div class="visual-orbit orbit-b"></div>
+        <div class="map-card">
+          <div class="map-top"><div><span class="tiny-label">FAMILY SPACE</span><strong>Everyone, in sync</strong></div><span class="live-pill"><b></b> CONCEPT PREVIEW</span></div>
+          <div class="map-art">
+            <svg class="map-lines" viewBox="0 0 540 340" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+              <path d="M-20 62 C90 88 95 20 180 55 S300 120 390 65 500 20 570 58"/><path d="M-20 145 C80 115 140 170 215 138 S340 100 390 165 490 220 570 175"/><path d="M-20 260 C70 220 145 290 220 240 S345 210 405 270 500 300 570 250"/><path d="M70 -20 C105 60 80 105 135 170 S180 270 150 360"/><path d="M280 -20 C250 60 310 110 285 175 S245 270 300 360"/><path d="M445 -20 C410 65 465 115 430 190 S420 285 470 360"/>
+              <path class="river" d="M-30 205 C90 165 130 220 205 190 S335 130 390 185 500 250 575 205"/>
+            </svg>
+            <div class="park park-one"></div><div class="park park-two"></div>
+            <div class="route route-one"></div><div class="route route-two"></div>
+            <div class="map-pin pin-one"><span>●</span><small>Home</small></div><div class="map-pin pin-two"><span>●</span><small>Alex</small></div><div class="map-pin pin-three"><span>●</span><small>Jordan</small></div>
+            <div class="map-compass">N<br><span>↑</span></div>
+            <div class="map-note"><span class="note-dot"></span><span><b>A shared plan</b><small>Illustrative map · no live location</small></span></div>
+          </div>
+          <div class="map-footer"><div class="family-mini"><span class="mini-avatar mint">A</span><span><b>Alex</b><small>Family member</small></span></div><div class="family-mini"><span class="mini-avatar peach">J</span><span><b>Jordan</b><small>Family member</small></span></div><div class="family-mini"><span class="mini-avatar lilac">S</span><span><b>Sam</b><small>Family member</small></span></div></div>
+        </div>
+        <div class="floating-message"><span class="message-icon">↗</span><span><b>Plans made simple</b><small>One shared family space</small></span><span class="message-check">✓</span></div>
+      </div>
+    </section>
+
+    <section class="ticker" aria-label="Grouplink features"><div class="ticker-track"><span>LOCATION, WITH PERMISSION</span><i>✳</i><span>MESSAGES THAT STAY TOGETHER</span><i>✳</i><span>ROUTES THAT BRING YOU CLOSER</span><i>✳</i><span>ONE FAMILY HUB</span><i>✳</i><span>LOCATION, WITH PERMISSION</span><i>✳</i><span>MESSAGES THAT STAY TOGETHER</span><i>✳</i></div></section>
+
+    <section class="intro section-wrap" id="features">
+      <div class="section-kicker">THE IDEA</div>
+      <div class="intro-grid"><h2>Less switching.<br><em>More together.</em></h2><div><p>Family life happens across maps, messages, calendars, and a dozen little updates. Grouplink is being designed to bring the essentials into one connected place—so the details that matter are easier to share.</p><a class="under-link" href="#how-it-works">A closer look <span>↗</span></a></div></div>
+      <div class="feature-grid">
+        <article class="feature-card feature-location"><div class="feature-number">01 / LOCATION</div><div class="feature-icon icon-location">⌖</div><h3>Know what’s happening.</h3><p>Share location with the people you choose, with clear controls over when sharing is on or off.</p><div class="feature-visual location-visual"><div class="mini-map-grid"></div><span class="mini-route"></span><b class="mini-pin p-a">A</b><b class="mini-pin p-b">J</b><span class="mini-home">⌂</span></div></article>
+        <article class="feature-card feature-chat"><div class="feature-number">02 / MESSAGING</div><div class="feature-icon icon-chat">↗</div><h3>Keep the conversation close.</h3><p>Bring family chats and practical updates into the same space as your plans.</p><div class="chat-preview"><div class="chat-line"><i>A</i><span><b>Alex</b><small>Leaving in a few minutes.</small></span><time>9:41</time></div><div class="chat-bubble">Sounds good — see you soon!</div><div class="chat-input"><span>Write a message…</span><b>↑</b></div></div></article>
+        <article class="feature-card feature-route"><div class="feature-number">03 / NAVIGATION</div><div class="feature-icon icon-route">⌁</div><h3>Make getting there easier.</h3><p>Plan destinations together, with offline navigation as part of the long-term vision.</p><div class="route-preview"><div class="route-stop"><i>●</i><span><b>Home</b><small>Starting point</small></span></div><div class="route-dash"></div><div class="route-stop"><i>◎</i><span><b>Meet-up spot</b><small>Shared destination</small></span></div><div class="route-time"><b>ONE SHARED PLAN</b><span>Route preview</span></div></div></article>
+      </div>
+    </section>
+
+    <section class="manifesto" id="how-it-works"><div class="section-wrap manifesto-inner"><div class="manifesto-left"><div class="section-kicker light-kicker">BUILT AROUND REAL LIFE</div><h2>One family.<br><em>One shared picture.</em></h2></div><div class="manifesto-right"><p>Imagine sharing a destination and having the people in your family space see the plan. Imagine opening a conversation right where the plan lives. That’s the connected experience we’re working toward.</p><div class="steps"><div><span>01</span><b>Create your family space</b><small>Invite people you trust.</small></div><div><span>02</span><b>Choose what to share</b><small>Location and updates stay under your control.</small></div><div><span>03</span><b>Coordinate in one place</b><small>Bring conversations, places, and plans together.</small></div></div></div></div></section>
+
+    <section class="privacy-section section-wrap" id="privacy"><div class="privacy-art"><div class="privacy-ring ring-one"></div><div class="privacy-ring ring-two"></div><div class="privacy-shield">✳</div><div class="privacy-tag tag-top">YOUR CHOICE</div><div class="privacy-tag tag-bottom">YOUR PEOPLE</div></div><div class="privacy-copy"><div class="section-kicker">TRUST IS THE FOUNDATION</div><h2>Connected by choice.<br><em>Private by design.</em></h2><p>Location is personal. Grouplink is being built around visible sharing controls, clear consent, and privacy-first engineering—not hidden tracking.</p><ul class="privacy-list"><li><span>✓</span> Sharing is explicit and revocable</li><li><span>✓</span> Clear visibility into who can see what</li><li><span>✓</span> Secure messaging is a core design goal</li><li><span>✓</span> No secret location sharing</li></ul></div></section>
+
+    <section class="status-section section-wrap" id="get-started"><div class="status-card"><div><div class="section-kicker">THE JOURNEY STARTS HERE</div><h2>Grouplink is<br><em>in development.</em></h2><p>We're building the foundations first: a reliable Android app, a connected web experience, and a secure shared backend. Follow along as it takes shape.</p><div class="status-actions"><a class="button button-primary" href="https://github.com/Phoenix7377/Grouplink-website" target="_blank" rel="noopener noreferrer">Website repository <span>↗</span></a><span class="release-note"><i></i> No public app download yet</span></div></div><div class="progress-panel"><div class="progress-top"><span>BUILDING THE FOUNDATION</span><b>IN PROGRESS</b></div><div class="progress-line"><span></span></div><div class="progress-item"><i class="done">✓</i><span><b>Project foundation</b><small>Android project started</small></span></div><div class="progress-item"><i class="active">02</i><span><b>Web experience</b><small>Public preview being built</small></span></div><div class="progress-item"><i>03</i><span><b>Shared backend</b><small>Architecture and security design</small></span></div><div class="progress-item"><i>04</i><span><b>Connected features</b><small>Accounts, sharing, and messaging</small></span></div></div></div></section>
+  </main>
+
+  <footer class="site-footer"><a class="brand" href="#top"><span class="brand-mark"><span></span><span></span><span></span></span><span>group<span class="brand-light">link</span></span></a><span>Bring your people closer.</span><span>© <span id="year"></span> Grouplink · In development</span></footer>
+</body>
+</html>
